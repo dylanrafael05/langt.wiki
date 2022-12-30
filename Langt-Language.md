@@ -148,7 +148,7 @@ let main() none
 Functions in langt can return values. The behaviour of this is identical to that of `C`, and as such will not be discussed here.
 What is present in langt that isn't in `C` though is the ability to overload functions with differing signatures:
 ```julia
-# NOTE: this form of expression body syntax is upcoming! If using the current compiler, use '=' instead
+# Note: this form of expression body syntax is upcoming! If using the current compiler, use '=' instead
 let add(x int32, y int32) int32 => x + y
 let add(x int64, y int64) int64 => x + y
 ```
